@@ -8,7 +8,7 @@
 
 <br><br>
 
-<a href="https://port-8zcbse8t1-jj-72e75164.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://portfolio-1-inky-ten.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://github.com/Jeevan4125"><img src="https://img.shields.io/badge/GitHub-24243E?style=for-the-badge&logo=github&logoColor=8B7FD9" /></a>
 <a href="https://linkedin.com/in/jeevan-kumar-s-74894b294"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:sjeevankumar12@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
